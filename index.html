@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car Jam Blitz: Parking Puzzle — Grayonix Studios</title>
+    <meta
+      name="description"
+      content="Clear colorful cars and buses, match passengers to the right ride, and beat 1,000 3D parking puzzles offline."
+    />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: linear-gradient(180deg, #5ca5f6 0%, #98cefd 50%, #e7f4ff 100%);
+        color: #3f2b25;
+        min-height: 100vh;
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 36px 20px 60px;
+      }
+      .card {
+        background: #fffdf8;
+        border: 3px solid #fff;
+        border-radius: 26px;
+        padding: 28px;
+        box-shadow: 0 12px 30px rgba(21, 89, 163, 0.18), 0 5px 0 rgba(186, 152, 108, 0.55);
+      }
+      .hero {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 22px;
+      }
+      .icon {
+        width: 112px;
+        height: 112px;
+        border-radius: 26px;
+        border: 3px solid #fff;
+        box-shadow: 0 8px 20px rgba(21, 89, 163, 0.25);
+        object-fit: cover;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.1;
+        color: #1d4ed8;
+        font-weight: 900;
+      }
+      .studio {
+        font-size: 0.9rem;
+        font-weight: 800;
+        color: #7b5d51;
+        margin-top: 4px;
+      }
+      .lead {
+        margin-top: 10px;
+        font-size: 1.02rem;
+        font-weight: 600;
+      }
+      .banner {
+        width: 100%;
+        border-radius: 18px;
+        border: 3px solid #fff;
+        margin-top: 22px;
+        display: block;
+        box-shadow: 0 8px 20px rgba(21, 89, 163, 0.2);
+      }
+      .btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 20px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 24px;
+        border-radius: 999px;
+        font-weight: 800;
+        text-decoration: none;
+        border: 2.5px solid #fff;
+        transition: transform 100ms ease;
+      }
+      .btn:active { transform: translateY(2px); }
+      .btn-primary {
+        background: linear-gradient(180deg, #ffea66 0%, #f59e0b 100%);
+        color: #4a2300;
+        box-shadow: 0 4px 0 #b45309;
+      }
+      .btn-secondary {
+        background: linear-gradient(180deg, #63c0ff 0%, #2288e8 100%);
+        color: #fff;
+        box-shadow: 0 4px 0 #1559a3;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-top: 22px;
+      }
+      .feat {
+        background: #fff7e8;
+        border: 2px solid #f0dec1;
+        border-radius: 18px;
+        padding: 16px;
+      }
+      .feat h3 { font-size: 1rem; color: #1d4ed8; margin-bottom: 4px; }
+      .feat p { font-size: 0.9rem; color: #61473d; }
+      footer {
+        margin-top: 28px;
+        text-align: center;
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: #1e3a8a;
+      }
+      footer a { color: #1e3a8a; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <div class="hero">
+          <img class="icon" src="./icon-512.png" alt="Car Jam Blitz icon" />
+          <div style="flex: 1; min-width: 220px;">
+            <h1>Car Jam Blitz: Parking Puzzle</h1>
+            <div class="studio">by Grayonix Studios</div>
+            <p class="lead">
+              Clear colorful cars and buses, match every waiting rider to the right color vehicle,
+              and beat 1,000 handcrafted-style 3D traffic puzzles!
+            </p>
+          </div>
+        </div>
+
+        <img
+          class="banner"
+          src="./feature-graphic-1024x500.png"
+          alt="Car Jam Blitz gameplay artwork"
+        />
+
+        <div class="btn-row">
+          <!-- Replace # with your live Google Play URL once published -->
+          <a class="btn btn-primary" href="#">Coming Soon on Google Play</a>
+          <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+        </div>
+
+        <div class="grid">
+          <div class="feat">
+            <h3>1,000 Levels &amp; 4 Modes</h3>
+            <p>Play Classic, Conveyor, VIP, and Mystery modes with Hard and Super Hard stages.</p>
+          </div>
+          <div class="feat">
+            <h3>Helpful Boosters</h3>
+            <p>Use Shuffle, Balloon VIP Airlift, and Queue Swap when parking bays get tight.</p>
+          </div>
+          <div class="feat">
+            <h3>7 Shuffling Themes</h3>
+            <p>Sunny Meadow, Aqua Harbor, Coral Oasis, Sky Metro, Cherry Blossom, Sunset Dunes, and Mint Alpine.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>
+          Support: <a href="mailto:mirzaali.build@gmail.com">mirzaali.build@gmail.com</a> ·
+          <a href="./privacy.html">Privacy Policy</a>
+        </p>
+        <p style="margin-top: 6px;">&copy; 2026 Grayonix Studios</p>
+      </footer>
+    </div>
+  </body>
+</html>
